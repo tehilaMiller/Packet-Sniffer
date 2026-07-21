@@ -1,0 +1,6 @@
+sniffer
+*.o
+*.out
+.vscode/
+*.swp
+.DS_Store
